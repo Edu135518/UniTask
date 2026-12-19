@@ -1,0 +1,52 @@
+name: unitask
+description: "UniTask - Gestor de tareas universitarias."
+
+publish_to: 'none'
+
+# Versión del prototipo académico.
+version: 0.1.0+2
+
+environment:
+  sdk: ^3.13.5
+
+# Dependencias de la aplicación.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Almacenamiento del perfil de usuario.
+  shared_preferences: ^2.5.6
+
+  # Autenticación biométrica.
+  local_auth: ^3.0.4
+
+  # Base de datos local SQLite.
+  sqflite: ^2.4.7
+  path: ^1.9.1
+
+  # Localización e idioma.
+  flutter_localizations:
+    sdk: flutter
+
+  # Notificaciones y recordatorios.
+  flutter_local_notifications: 20.1.0
+  flutter_timezone: 5.1.1
+  timezone: 0.10.1
+
+# Dependencias de desarrollo y pruebas.
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.9.3
+
+# Configuración de Flutter.
+flutter:
+  uses-material-design: true
+
+  # Recursos gráficos de UniTask.
+  assets:
+    - assets/icon/unitask_icon.png
